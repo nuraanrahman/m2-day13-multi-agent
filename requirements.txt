@@ -1,0 +1,13 @@
+langgraph>=0.2
+langchain-openai
+langchain-core
+openai>=1.0
+sqlalchemy>=2.0
+asyncpg
+pgvector
+python-dotenv
+pydantic-settings
+fastapi
+uvicorn[standard]
+httpx
+rank-bm25
